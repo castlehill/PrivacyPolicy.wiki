@@ -1,6 +1,6 @@
 PRIVACY POLICY MODEL FOR MOBILE APPLICATIONS
  
-This privacy policy governs your use of the software application Flashlight (“Application”) for mobile devices that was created by CastleHill Software. This is a flashlight app that does not collect personal information.
+This privacy policy governs your use of the software application Flashlight (“Application”) for mobile devices that was created by CastleHill Software. This is a flashlight app that does not collect personal information.  I can record audio, in order to run the feature where the flashlight turns on when it hears a loud noise.  It does not save the audio.
  
 What information does the Application obtain and how is it used?
  
